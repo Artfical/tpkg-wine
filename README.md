@@ -10,13 +10,13 @@ sudo tpkg install wine
 
 | | |
 |---|---|
-| Version | 10.0-3 |
+| Version | 10.0-4 |
 | Licence | LGPL-2.1-or-later (Wine); the libraries it carries are under zlib, libpng, IJG, MIT, BSD and LGPL licences |
 | Upstream | https://www.winehq.org |
 | Needs | [`xorg`](https://github.com/Artfical/tpkg-xorg), [`busybox`](https://github.com/Artfical/tpkg-busybox) |
-| Needs tOS build | 634 or newer |
-| Size | 73933600 bytes (231993651 unpacked) |
-| SHA-256 of the `.tpkg` | `d9aa3a672eaa3f1e920f5daa5a360cb705012bc0fb279cd6adbe2569daccde9a` |
+| Needs tOS build | 732 or newer |
+| Size | 50121032 bytes (144230569 unpacked) |
+| SHA-256 of the `.tpkg` | `40f25fa0cb8a858832d7627a6873bd2dd1154e2887cfd2582130ab5eb02ba9f1` |
 
 ## Commands it adds
 
@@ -33,14 +33,14 @@ sudo tpkg install wine
 
 ## Download
 
-The package file (`wine-10.0-3.tpkg`) and the sources it was built from are the assets of the
-[v10.0-3 release](https://github.com/Artfical/tpkg-wine/releases/tag/v10.0-3).
+The package file (`wine-10.0-4.tpkg`) and the sources it was built from are the assets of the
+[v10.0-4 release](https://github.com/Artfical/tpkg-wine/releases/tag/v10.0-4).
 Git holds only the text: `meta.json`, the licences and `NOTICE.txt` (how it was built and what was changed).
 
 Sources in the release:
 - `wine-10.0.tar.xz`
 
-Check a download: `sha256sum wine-10.0-3.tpkg` must give the hash above.
+Check a download: `sha256sum wine-10.0-4.tpkg` must give the hash above.
 
 ## Signatures
 
