@@ -1,6 +1,6 @@
 {
  "name": "wine",
- "version": "10.0",
+ "version": "10.0-3",
  "license": "LGPL-2.1-or-later (Wine); the libraries it carries are under zlib, libpng, IJG, MIT, BSD and LGPL licences",
  "homepage": "https://www.winehq.org",
  "licenses": [
@@ -24,9 +24,9 @@
   "wine-10.0.tar.xz"
  ],
  "desc": "Wine 10.0: runs 64-bit Windows programs (console and windowed, with the X server of the xorg package: tos-x wine program.exe) and installs .msi packages (wine msiexec /i file.msi); no sound, no OpenGL or Direct3D",
- "file": "wine-10.0.tpkg",
- "size": 73700471,
- "sha256": "3811710bafc4f3d0682f4895ba5e8f7c3938e6d8b2b7cb38d1b447f45eaccc63",
+ "file": "wine-10.0-3.tpkg",
+ "size": 73933600,
+ "sha256": "d9aa3a672eaa3f1e920f5daa5a360cb705012bc0fb279cd6adbe2569daccde9a",
  "unpacked": 231993651,
  "min_build": 634,
  "depends": [
