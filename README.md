@@ -1,6 +1,6 @@
 # wine
 
-Wine 10.0: runs 64-bit Windows programs (console and windowed, with the X server of the xorg package: tos-x wine program.exe) and installs .msi packages (wine msiexec /i file.msi); no sound, no OpenGL or Direct3D
+Wine 10.0: runs 64-bit and 32-bit Windows programs (console and windowed, with the X server of the xorg package: tos-x wine program.exe), with sound, and installs .msi packages (wine msiexec /i file.msi); no OpenGL or Direct3D
 
 A package for [tOS](https://github.com/Artfical/tOS), installed with `tpkg`:
 
@@ -10,13 +10,13 @@ sudo tpkg install wine
 
 | | |
 |---|---|
-| Version | 10.0-4 |
+| Version | 10.0-5 |
 | Licence | LGPL-2.1-or-later (Wine); the libraries it carries are under zlib, libpng, IJG, MIT, BSD and LGPL licences |
 | Upstream | https://www.winehq.org |
-| Needs | [`xorg`](https://github.com/Artfical/tpkg-xorg), [`busybox`](https://github.com/Artfical/tpkg-busybox) |
-| Needs tOS build | 732 or newer |
-| Size | 50121032 bytes (144230569 unpacked) |
-| SHA-256 of the `.tpkg` | `40f25fa0cb8a858832d7627a6873bd2dd1154e2887cfd2582130ab5eb02ba9f1` |
+| Needs | [`xorg`](https://github.com/Artfical/tpkg-xorg), [`busybox`](https://github.com/Artfical/tpkg-busybox), [`alsa-lib`](https://github.com/Artfical/tpkg-alsa-lib) |
+| Needs tOS build | 743 or newer |
+| Size | 95154973 bytes (309544613 unpacked) |
+| SHA-256 of the `.tpkg` | `3f89122d5b9c7042a6dbd90473fac39538d2d79b7dfed4278554f5df863c5f5b` |
 
 ## Commands it adds
 
@@ -33,14 +33,14 @@ sudo tpkg install wine
 
 ## Download
 
-The package file (`wine-10.0-4.tpkg`) and the sources it was built from are the assets of the
-[v10.0-4 release](https://github.com/Artfical/tpkg-wine/releases/tag/v10.0-4).
+The package file (`wine-10.0-5.tpkg`) and the sources it was built from are the assets of the
+[v10.0-5 release](https://github.com/Artfical/tpkg-wine/releases/tag/v10.0-5).
 Git holds only the text: `meta.json`, the licences and `NOTICE.txt` (how it was built and what was changed).
 
 Sources in the release:
 - `wine-10.0.tar.xz`
 
-Check a download: `sha256sum wine-10.0-4.tpkg` must give the hash above.
+Check a download: `sha256sum wine-10.0-5.tpkg` must give the hash above.
 
 ## Signatures
 

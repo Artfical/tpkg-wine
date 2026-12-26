@@ -1,6 +1,6 @@
 {
  "name": "wine",
- "version": "10.0-4",
+ "version": "10.0-5",
  "license": "LGPL-2.1-or-later (Wine); the libraries it carries are under zlib, libpng, IJG, MIT, BSD and LGPL licences",
  "homepage": "https://www.winehq.org",
  "licenses": [
@@ -23,15 +23,16 @@
  "sources": [
   "wine-10.0.tar.xz"
  ],
- "desc": "Wine 10.0: runs 64-bit Windows programs (console and windowed, with the X server of the xorg package: tos-x wine program.exe) and installs .msi packages (wine msiexec /i file.msi); no sound, no OpenGL or Direct3D",
- "file": "wine-10.0-4.tpkg",
- "size": 50121032,
- "sha256": "40f25fa0cb8a858832d7627a6873bd2dd1154e2887cfd2582130ab5eb02ba9f1",
- "unpacked": 144230569,
- "min_build": 732,
+ "desc": "Wine 10.0: runs 64-bit and 32-bit Windows programs (console and windowed, with the X server of the xorg package: tos-x wine program.exe), with sound, and installs .msi packages (wine msiexec /i file.msi); no OpenGL or Direct3D",
+ "file": "wine-10.0-5.tpkg",
+ "size": 95154973,
+ "sha256": "3f89122d5b9c7042a6dbd90473fac39538d2d79b7dfed4278554f5df863c5f5b",
+ "unpacked": 309544613,
+ "min_build": 743,
  "depends": [
   "xorg",
-  "busybox"
+  "busybox",
+  "alsa-lib"
  ],
  "commands": {
   "wine": "bin/tos-wine",
